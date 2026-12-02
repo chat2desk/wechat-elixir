@@ -4,7 +4,7 @@ defmodule Wechat.Mixfile do
   def project do
     [
       app: :wechat,
-      version: "0.3.7",
+      version: "0.3.8",
       elixir: "~> 1.5",
       elixirc_options: [warnings_as_errors: true],
       build_embedded: Mix.env == :prod,
@@ -44,7 +44,7 @@ defmodule Wechat.Mixfile do
     [
       {:httpoison, "~> 0.13"},
       {:jason, "~> 1.0-rc"},
-      {:sweet_xml, "~> 0.6.5"},
+      {:sweet_xml, "~> 0.7.0"},
       {:secure_random, "~> 0.5"},
       {:plug, "~> 1.0", optional: true},
 

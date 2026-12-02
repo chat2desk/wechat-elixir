@@ -43,6 +43,11 @@ defmodule Wechat.Plugs.MessageParser do
       conn
       |> send_resp(400, "")
       |> halt
+  catch
+    :exit, {:fatal, _reason} ->
+      conn
+      |> send_resp(400, "")
+      |> halt
   end
 
   defp verify_msg_signature(%{"Encrypt" => msg_encrypted},
