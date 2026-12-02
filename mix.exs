@@ -44,7 +44,7 @@ defmodule Wechat.Mixfile do
     [
       {:httpoison, "~> 0.13"},
       {:jason, "~> 1.0-rc"},
-      {:sweet_xml, "~> 0.6.5"},
+      {:sweet_xml, "~> 0.7.0"},
       {:secure_random, "~> 0.5"},
       {:plug, "~> 1.0", optional: true},
 
